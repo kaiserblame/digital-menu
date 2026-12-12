@@ -59,3 +59,14 @@ footer {
   padding: 16px 20px;
   margin-top: 30px;
 }
+.promo-banner {
+  background-color: #c62828;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-align: center;
+  letter-spacing: 1px;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
