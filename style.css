@@ -52,3 +52,10 @@ footer {
   text-align: center;
   font-size: 0.9rem;
 }
+#desserts {
+  background-color: #fff0e0;
+  border: 2px solid #d9b99b;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-top: 30px;
+}
